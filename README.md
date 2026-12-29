@@ -5,9 +5,9 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Koteika3528/connect"><img src="https://raw.githubusercontent.com/Koteika3528/connect/main/docs/windows-home.png" alt="Connect"></a>
+<a href="https://github.com/Koteika3528/connect"><img src="https://raw.githubusercontent.com/Koteika3528/connect/main/docs/cover.png" alt="Connect"></a>
 <h3><a href="https://github.com/Koteika3528/connect">Connect</a></h3>
-A VPN client for Windows, Android, TV and Linux that uses several internet lines at once. 30 thousand lines of Go and Kotlin, used every day.
+A VPN client that fights back when the network cuts it. Joins several internet lines, opens blocked sites without a VPN, eats almost any link. Windows, Android, TV, Linux.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Koteika3528/tv-box"><img src="https://raw.githubusercontent.com/Koteika3528/tv-box/main/docs/panel.jpg" alt="tv-box"></a>
