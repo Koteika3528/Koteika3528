@@ -1,16 +1,39 @@
-### Hi, I'm Kotik
+<h2 align="center">Hi, I'm Kotik</h2>
+<p align="center">I build network software, Android and desktop apps, and the Linux servers they run on.</p>
+<p align="center"><a href="https://t.me/kotik3528"><b>Telegram @kotik3528</b></a> · open to freelance work</p>
 
-I run Linux servers and networks and write my own tools for them. Mostly Python, Bash and Go, with Kotlin and C when a project needs it.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Koteika3528/connect"><img src="https://raw.githubusercontent.com/Koteika3528/connect/main/docs/windows-home.png" alt="Connect"></a>
+<h3><a href="https://github.com/Koteika3528/connect">Connect</a></h3>
+A VPN client for Windows, Android, TV and Linux that uses several internet lines at once. 30 thousand lines of Go and Kotlin, used every day.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Koteika3528/tv-box"><img src="https://raw.githubusercontent.com/Koteika3528/tv-box/main/docs/panel.jpg" alt="tv-box"></a>
+<h3><a href="https://github.com/Koteika3528/tv-box">tv-box</a></h3>
+Turns a cheap mini PC into an Android TV box: home screen, installer on a USB stick, updates that go back by themselves.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Koteika3528/lisya"><img src="https://raw.githubusercontent.com/Koteika3528/lisya/main/docs/confirm.png" alt="Lisya"></a>
+<h3><a href="https://github.com/Koteika3528/lisya">Lisya</a></h3>
+A little fox who lives on the desktop and runs the computer when asked, with a local or a cloud model. Dangerous actions are stopped by code, not by the model.
+</td>
+<td valign="top">
+<a href="https://github.com/Koteika3528/kotiks-messenger"><img src="https://raw.githubusercontent.com/Koteika3528/kotiks-messenger/main/docs/chat.png" alt="Kotik's Messenger"></a>
+<h3><a href="https://github.com/Koteika3528/kotiks-messenger">Kotik's Messenger</a></h3>
+A self-hosted messenger with video and music. Video plays seconds after upload, because each piece is encoded when somebody watches it.
+</td>
+</tr>
+</table>
 
-| Project | What it does |
-|---|---|
-| [**connect**](https://github.com/Koteika3528/connect) | Network client for Windows, Android and Android TV. It joins several weak connections into one, even for a single download |
-| [**lisya**](https://github.com/Koteika3528/lisya) | A desktop fox that runs your computer by request, with a local or remote model |
-| [**tv-box**](https://github.com/Koteika3528/tv-box) | Android TV for small Intel computers: installer, remote control, updates that roll back |
-| [**oneui7-tab-s5e**](https://github.com/Koteika3528/oneui7-tab-s5e) | Android 15 on a 2019 tablet that stopped at 11 |
-| [**fleet-hub**](https://github.com/Koteika3528/fleet-hub) | Managing Linux machines that sit behind NAT |
-| [**multiwan-gateway**](https://github.com/Koteika3528/multiwan-gateway) | One home gateway, several internet lines |
+**[multiwan-gateway](https://github.com/Koteika3528/multiwan-gateway)**: one Linux box, several internet providers, sharing and failover, tested on a virtual network that breaks on purpose.
 
-Also here: [kotiks-messenger](https://github.com/Koteika3528/kotiks-messenger), [ssh-hub](https://github.com/Koteika3528/ssh-hub), [server-backup](https://github.com/Koteika3528/server-backup), [resumable-upload](https://github.com/Koteika3528/resumable-upload).
+### What I can do for you
 
-Telegram: [@kotik3528](https://t.me/kotik3528)
+- **Networks and servers:** VPN, gateways with several providers, monitoring, Docker, migrations, finding out why it is slow.
+- **Apps:** Android (Kotlin, Compose), Windows and Linux programs (Go, Python), installers and automatic updates.
+- **Backends and bots:** FastAPI, WebSocket, PostgreSQL, Telegram bots, assistants on local or cloud models.
+- **Devices:** Android images and launchers, mini PCs, Raspberry Pi, OpenWrt.
